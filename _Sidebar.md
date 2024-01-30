@@ -1,7 +1,17 @@
-* Connectors
-  * [Big Query](Connector_CSV)
-  * [CSV](Connector_CSV)
+## Connectors
+  * Databases
+    * [Big Query](connector_bigquery)
+    * [Databricks](connector_databricks)
+    * [MySQL](connector_mysql)
+    * [PostgreSQL](connector_postgresql)
+    * [Snowflake](connector_snowflake)
+    * [SQL Server](connector_mssql)
+  * Files
+    * [CSV](connector_csv)
+  * Others
+    * [Empty](connector_empty)
 
-* Exporters
-  * Test
-  * Test 2
+## Exporters
+  * [CSV](exporter_csv)
+  * [JSON](exporter_json)
+  * [TRX (for Azure DevOps test plan)](exporter_trx)
