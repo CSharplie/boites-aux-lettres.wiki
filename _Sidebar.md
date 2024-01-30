@@ -1,6 +1,6 @@
 ## Connectors
   * Databases
-    * [Big Query](connector_bigquery)
+    * [Big Query](Big%40Query%40connector)
     * [Databricks](connector_databricks)
     * [MySQL](connector_mysql)
     * [PostgreSQL](connector_postgresql)
