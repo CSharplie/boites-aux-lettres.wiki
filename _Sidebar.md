@@ -1,6 +1,6 @@
 * Connectors
+  * [Big Query](Connector_CSV)
   * [CSV](Connector_CSV)
-  * Test 2
 
 * Exporters
   * Test
