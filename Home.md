@@ -2,7 +2,14 @@
 
 Ploosh is yaml based framework used to automatized the testing process in data projects. 
 
-![Big Query](images/bigquery.png)
+
+## Connectors
+| Type      | Connectors |
+|-----------|:----------|
+| Databases | [![Big Query](images/bigquery.png)](Big-Query-connector) [![Databricks](images/databricks.png)](Databricks-connector) [![Snowflake](images/snowflake.png)](Snowflake-connector) [![Sql Server](images/mssql.png)](SQL-Server-connector) [![PostgreSQL](images/postgresql.png)](PostgreSQL-connector) [![MySQL](images/mysql.png)](MySQL-connector)
+| Files     | [![CSV](images/csv.png)](CSV-connector)
+| Others    | [![CSV](images/empty.png)](Empty-connector)
+| Not yet but soon    | ![Excel](images/excel.png) ![JSON](images/JSON.png) ![Oracle](images/oracle.png) 
 
 # Get started
 
@@ -19,7 +26,7 @@ Install from [PyPi](https://pypi.org/project/ploosh/) package manager:
 pip install ploosh
 ```
 
-To use Microsoft SQL Server connector on linux please follow the instructions to add the [ODBC driver](https://learn.microsoft.com/en-us/sql/connect/odbc/linux-mac/installing-the-microsoft-odbc-driver-for-sql-server?view=sql-server-ver15&tabs=ubuntu18-install%2Calpine17-install%2Cdebian8-install%2Credhat7-13-install%2Crhel7-offline#18)
+:warning: To use Microsoft SQL Server connector on linux please follow the instructions to add the [ODBC driver](SQL-Server-connector)
 
 ## Setup connection file
 Add a yaml file with name "connections.yml" and following content:
@@ -65,3 +72,5 @@ Test rejected data:
 ``` shell
 ploosh --connections "connections.yml" --cases "test_cases" --p_my_sql_server_password "mypassword"
 ```
+
+## Test results
