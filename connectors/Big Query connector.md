@@ -4,7 +4,7 @@
 * __type:__ bigquery
 * __credentials:__ The authantication use a [google keyfile](https://googleapis.dev/python/google-api-core/latest/auth.html) encoded in base 64
 
-:warning: it's highly recommanded to use a parameter to pass the credentials value
+:warning: it's highly recommanded to use a [parameter](/Custom-parameters) to pass the credentials value
 
 ``` yaml
 type: bigquery
@@ -22,7 +22,7 @@ bigquery_exemple:
 ## Configuration
 * __type:__ bigquery
 * __connection:__ name of big query connection to use
-* __query:__ the query to execute on big query
+* __query:__ the sql query to execute on big query
 
 ``` yaml
 connection: {connection name}
